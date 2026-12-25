@@ -27,6 +27,8 @@ with tempfile.TemporaryDirectory() as t:
     (t / "p.json").write_text(json.dumps({"jacket": [100, 50, 100, 100]}))
     assert cut(t / "d.png", t / "p.json", t / "parts") == {"jacket": "ff4700"}
     assert Image.open(t / "parts/jacket.png").size == (100, 100)
+    page = Image.open(t / "parts/all-parts.png").convert("RGB")
+    assert page.size == (1440, 260) and page.getpixel((55, 73)) == (255, 71, 0)  # the part is on the overview
     clear = Image.new("RGBA", (300, 200), (0, 0, 0, 0))  # a see-through background must become white, not black
     clear.save(t / "clear.png")
     assert cut(t / "clear.png", t / "p.json", t / "parts") == {"jacket": "ffffff"}
