@@ -6,7 +6,7 @@
 
 ![A drawing of an anime character on the left, turning into a wireframe and then a finished 3D model on the right](images/drawing-to-3d-anime-character-vroid-ai-skill.jpg)
 
-I can't model in 3D. These are the steps that worked for me, from the QuantumLab video "I Can't Model in 3D. 4 AIs Built My Anime Character".
+I can't model in 3D. These are the steps that worked for me, from the QuantumLab video ["I Can't Model in 3D. 4 AIs Built My Anime Character"](https://youtu.be/anvVdJqlz3s).
 
 ## How it works
 
